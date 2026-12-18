@@ -8,6 +8,16 @@
 
 Which part of a turn should I watch again? AI4Snow connects that question to a moment in the rider’s video. The rider can inspect the original footage alongside a tracked pose, replay a specific turn and ask for a drill.
 
+## Community vision
+
+You’re on the chairlift, replaying a clip a friend just filmed. You keep going back to the same two seconds. *That turn felt so much smoother. What did I do differently? How do I do it again?*
+
+I want every rider to get a clear answer for free, with just a phone video. I’d love to build an open-source community around AI4Snow where riders share turns they’re curious about, coaches show what to look for, and developers build tools that help others spot the same moments in their own runs.
+
+**By the time you get off the lift, you should have one thing you’re excited to try.**
+
+[Get in touch](https://gem-dot.github.io/#community) and tell me what you’d like to learn, teach or build.
+
 ## Demo
 
 ![Recorded upload, tracking and review with processing time condensed](media/workflow.gif)
